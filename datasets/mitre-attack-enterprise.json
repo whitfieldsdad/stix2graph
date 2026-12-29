@@ -1,0 +1,272 @@
+[
+    {
+        "name": "MITRE ATT&CK Enterprise",
+        "short_name": "mitre-attack-enterprise",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (1.0)",
+        "short_name": "mitre-attack-enterprise-1.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-1.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (2.0)",
+        "short_name": "mitre-attack-enterprise-2.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-2.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (3.0)",
+        "short_name": "mitre-attack-enterprise-3.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-3.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (4.0)",
+        "short_name": "mitre-attack-enterprise-4.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-4.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (5.0)",
+        "short_name": "mitre-attack-enterprise-5.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-5.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (5.1)",
+        "short_name": "mitre-attack-enterprise-5.1",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-5.1.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (5.2)",
+        "short_name": "mitre-attack-enterprise-5.2",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-5.2.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (6.0)",
+        "short_name": "mitre-attack-enterprise-6.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-6.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (6.1)",
+        "short_name": "mitre-attack-enterprise-6.1",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-6.1.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (6.2)",
+        "short_name": "mitre-attack-enterprise-6.2",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-6.2.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (6.3)",
+        "short_name": "mitre-attack-enterprise-6.3",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-6.3.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (7.0)",
+        "short_name": "mitre-attack-enterprise-7.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-7.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (7.1)",
+        "short_name": "mitre-attack-enterprise-7.1",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-7.1.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (7.2)",
+        "short_name": "mitre-attack-enterprise-7.2",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-7.2.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (8.0)",
+        "short_name": "mitre-attack-enterprise-8.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-8.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (8.1)",
+        "short_name": "mitre-attack-enterprise-8.1",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-8.1.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (8.2)",
+        "short_name": "mitre-attack-enterprise-8.2",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-8.2.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (9.0)",
+        "short_name": "mitre-attack-enterprise-9.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-9.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (10.0)",
+        "short_name": "mitre-attack-enterprise-10.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-10.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (10.1)",
+        "short_name": "mitre-attack-enterprise-10.1",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-10.1.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (11.0)",
+        "short_name": "mitre-attack-enterprise-11.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-11.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (11.1)",
+        "short_name": "mitre-attack-enterprise-11.1",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-11.1.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (11.2)",
+        "short_name": "mitre-attack-enterprise-11.2",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-11.2.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (11.3)",
+        "short_name": "mitre-attack-enterprise-11.3",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-11.3.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (12.0)",
+        "short_name": "mitre-attack-enterprise-12.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-12.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (12.1)",
+        "short_name": "mitre-attack-enterprise-12.1",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-12.1.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (13.0)",
+        "short_name": "mitre-attack-enterprise-13.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-13.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (13.1)",
+        "short_name": "mitre-attack-enterprise-13.1",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-13.1.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (14.0)",
+        "short_name": "mitre-attack-enterprise-14.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-14.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (14.1)",
+        "short_name": "mitre-attack-enterprise-14.1",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-14.1.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (15.0)",
+        "short_name": "mitre-attack-enterprise-15.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-15.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (15.1)",
+        "short_name": "mitre-attack-enterprise-15.1",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-15.1.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (16.0)",
+        "short_name": "mitre-attack-enterprise-16.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-16.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (16.1)",
+        "short_name": "mitre-attack-enterprise-16.1",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-16.1.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (17.0)",
+        "short_name": "mitre-attack-enterprise-17.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-17.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (17.1)",
+        "short_name": "mitre-attack-enterprise-17.1",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-17.1.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (18.0)",
+        "short_name": "mitre-attack-enterprise-18.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-18.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (18.1)",
+        "short_name": "mitre-attack-enterprise-18.1",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-18.1.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (19.0)",
+        "short_name": "mitre-attack-enterprise-19.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-19.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (19.1)",
+        "short_name": "mitre-attack-enterprise-19.1",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-19.1.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (19.2)",
+        "short_name": "mitre-attack-enterprise-19.2",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-19.2.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (20.0)",
+        "short_name": "mitre-attack-enterprise-20.0",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-20.0.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (20.1)",
+        "short_name": "mitre-attack-enterprise-20.1",
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/refs/heads/master/enterprise-attack/enterprise-attack-20.1.json",
+        "priority": 1
+    },
+    {
+        "name": "MITRE ATT&CK Enterprise (20.2)",
+        "short_name": "mitre-attack-enterprise-20.2",
+        "url": "https://github.com/mitre-attack/attack-stix-data/raw/refs/heads/master/enterprise-attack/enterprise-attack-20.2.json",
+        "priority": 1
+    }
+]
