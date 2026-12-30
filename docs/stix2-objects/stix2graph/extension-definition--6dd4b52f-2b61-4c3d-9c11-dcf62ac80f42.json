@@ -1,0 +1,15 @@
+{
+    "type": "extension-definition",
+    "spec_version": "2.1",
+    "id": "extension-definition--6dd4b52f-2b61-4c3d-9c11-dcf62ac80f42",
+    "created_by_ref": "identity--a7468140-938f-42a5-8bbe-4f467d99319c",
+    "created": "2026-12-29T00:00:00.000Z",
+    "modified": "2026-12-29T00:00:00.000Z",
+    "name": "stix2graph evidence",
+    "description": "Links generated STIX 2 objects to the objects that they are based on.",
+    "schema": "Adds one required property: `evidence_refs` (list of type identifier), which contains the IDs of the STIX 2 objects that the generated object is based on.",
+    "version": "1.0.0",
+    "extension_types": [
+        "property-extension"
+    ]
+}
